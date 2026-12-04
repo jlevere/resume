@@ -1,12 +1,12 @@
 # Resume
 
-### [My resume](https://github.com/jLevere/resume/releases/latest/) written in [Typst](https://github.com/typst/typst)
+### [My resume](https://github.com/jlevere/resume/releases/latest/) written in [Typst](https://github.com/typst/typst)
 
 This repository contains my personal resume written in Typst. These documents are compiled using the Typst compiler in a GitHub Actions workflow. The compiler extracts input variables such as name and email directly from GitHub, which are then passed through the [--inputs](https://typst.app/docs/reference/foundations/sys/) CLI flag during the compilation process. Typst compiles the resume into a PDF format, and this PDF is then published as a release.
 
 ## Resume
 
-![Resume preview](https://github.com/jLevere/resume/releases/latest/download/resume.png)
+![Resume preview](https://github.com/jlevere/resume/releases/latest/download/resume.png)
 
 ## Typst
 
